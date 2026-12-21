@@ -1,0 +1,10 @@
+About My Project
+
+My name is a beginner programmer.
+
+I am learning:
+- Git
+- GitHub
+- HTML
+- CSS
+- JavaScript
